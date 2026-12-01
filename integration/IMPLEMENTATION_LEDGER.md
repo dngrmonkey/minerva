@@ -7,7 +7,7 @@ Status: Stage 0 in progress.
 | Step | Objective | Status | Evidence / exit criterion |
 |---|---|---|---|
 | 0.1 | Repository discovery | Complete | Repository listings and authoritative records reviewed; limitations in protected baseline |
-| 0.2 | Persistent baseline and ledger | Pending read-back | AJ approved existing repository; both records must be committed and independently read back |
+| 0.2 | Persistent baseline and ledger | Complete | Both records committed and read back on main; baseline c38ae271ad1382341816790829ce5c5f77bf40e7; initial ledger de325f8a3fb0c516eb67656d6c02f19a928193b7 |
 | 0.3 | Runtime baseline verification | Pending | Reconcile installed specialist procedures, actual execution environment and current approved handoff; no production disruption |
 | 1 | Capability audit | Pending | Evidence-backed specialist matrix and dependencies |
 | 2 | Common contracts | Pending | Approved minimal interfaces, storage and ownership; reconcile artifact 03 |
@@ -33,4 +33,4 @@ Status: Stage 0 in progress.
 - No default timeout and inherited environment in experimental GALATEA runner require review.
 
 ## Next action
-After verified read-back of both integration records, perform 0.3 read-only runtime baseline reconciliation. No operational changes authorized by this ledger.
+Perform 0.3 read-only runtime baseline reconciliation. No operational changes authorized by this ledger.
