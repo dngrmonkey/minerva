@@ -8,7 +8,7 @@ Status: Stage 0 in progress.
 |---|---|---|---|
 | 0.1 | Repository discovery | Complete | Repository listings and authoritative records reviewed; limitations in protected baseline |
 | 0.2 | Persistent baseline and ledger | Complete | Both records committed and read back on main; baseline c38ae271ad1382341816790829ce5c5f77bf40e7; initial ledger de325f8a3fb0c516eb67656d6c02f19a928193b7 |
-| 0.3 | Runtime baseline verification | Pending | Reconcile installed specialist procedures, actual execution environment and current approved handoff; no production disruption |
+| 0.3 | Runtime baseline verification | Partial pass | Local dependency, authenticated read access and non-interactive execution preflight passed; specialist contract reconciliation and formal handoff verification remain |
 | 1 | Capability audit | Pending | Evidence-backed specialist matrix and dependencies |
 | 2 | Common contracts | Pending | Approved minimal interfaces, storage and ownership; reconcile artifact 03 |
 | 3 | Manual-trigger proof | Pending | Real bounded assignment, execution, return, review and revision |
@@ -33,4 +33,7 @@ Status: Stage 0 in progress.
 - No default timeout and inherited environment in experimental GALATEA runner require review.
 
 ## Next action
-Perform 0.3 read-only runtime baseline reconciliation. No operational changes authorized by this ledger.
+Complete specialist contract and formal handoff reconciliation; proceed to capability audit. No operational changes authorized by this ledger.
+
+## Runtime preflight — 2026-12-01
+User-supplied terminal evidence: all six required executables respond; subscription authentication active; public and authenticated private Git reads succeeded; non-interactive structured result matched expected sentinel, one turn, no reported errors. Execution duration 2.559 seconds. Reported cache creation 63,035 tokens and list-price equivalent USD 0.504688; actual billing not established. Windows PowerShell empty argument parsing required correction. Local authenticated writes, production rendering, isolation and autonomous activation remain untested. No account identifiers or raw logs retained here.
