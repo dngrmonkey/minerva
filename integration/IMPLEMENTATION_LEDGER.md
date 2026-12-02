@@ -40,3 +40,6 @@ User-supplied terminal evidence: all six required executables respond; subscript
 
 ## MIN-INT-G01 — Storage boundary approval
 2026-12-01: Product Owner approved a private companion exchange for synthetic testing only. Repository creation and private visibility verified; governance boundary and six reserved record directories initialized and read back. Connected GitHub write access verified. No production or autonomous execution authorized. Next: reconcile formal specialist contracts and approve common record schemas before any executable assignment. Local authenticated write remains untested.
+
+## Exchange v0.1 structural schema checkpoint
+MIN-INT-G02 approved detailed schema development. Candidate contract committed and verified. Six Draft 2020-12 schemas generated locally; jsonschema 4.26.0 meta-schema checks and 47 structural fixtures passed (6 positive, 41 negative). Standalone validator rerun passed. Package delivered as a conversation artifact; schema bytes not yet committed to GitHub. Placeholder references/hashes are synthetic and unresolved. Nested payload representations provisional. Semantic authorization, lifecycle, concurrency, filesystem confinement, actual checksum verification and execution gates remain unimplemented/untested. Next: persist exact schema package contents and develop semantic validation fixtures. No production changes.
