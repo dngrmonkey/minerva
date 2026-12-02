@@ -37,3 +37,6 @@ Complete specialist contract and formal handoff reconciliation; proceed to capab
 
 ## Runtime preflight — 2026-12-01
 User-supplied terminal evidence: all six required executables respond; subscription authentication active; public and authenticated private Git reads succeeded; non-interactive structured result matched expected sentinel, one turn, no reported errors. Execution duration 2.559 seconds. Reported cache creation 63,035 tokens and list-price equivalent USD 0.504688; actual billing not established. Windows PowerShell empty argument parsing required correction. Local authenticated writes, production rendering, isolation and autonomous activation remain untested. No account identifiers or raw logs retained here.
+
+## MIN-INT-G01 — Storage boundary approval
+2026-12-01: Product Owner approved a private companion exchange for synthetic testing only. Repository creation and private visibility verified; governance boundary and six reserved record directories initialized and read back. Connected GitHub write access verified. No production or autonomous execution authorized. Next: reconcile formal specialist contracts and approve common record schemas before any executable assignment. Local authenticated write remains untested.
